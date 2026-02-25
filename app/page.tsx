@@ -64,7 +64,7 @@ function EmpireContent() {
 
       {/* 标题 */}
       <div style={{ textAlign: 'center', marginBottom: '40px' }}>
-        <h1 style={{ fontSize: '4rem', fontWeight: '900', letterSpacing: '-2px', margin: 0, color: isPlaying ? '#3b82f6' : '#fff' }}>ECHRURA</h1>
+        <h1 style={{ fontSize: '4rem', fontWeight: '900', letterSpacing: '-2px', margin: 0, color: isPlaying ? '#3b82f6' : '#fff' }}>ECHORURA</h1>
         <p style={{ color: '#444', fontSize: '12px', letterSpacing: '4px' }}>RESONANCE NODE</p>
       </div>
 
